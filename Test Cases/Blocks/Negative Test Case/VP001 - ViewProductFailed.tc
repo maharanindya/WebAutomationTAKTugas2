@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>VP001 - ViewProductFailed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ee3fc1e3-8e43-42f5-87df-09fe672113f1</testCaseGuid>
+</TestCaseEntity>

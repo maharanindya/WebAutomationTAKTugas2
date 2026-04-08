@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Berhasil register</description>
+   <name>RG001 - Duplicate_Email</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>79afc022-e469-4eef-9246-b4fd6f516d9f</testCaseGuid>
+</TestCaseEntity>

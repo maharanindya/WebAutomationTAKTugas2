@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Scenario login gagal karena salah password</description>
+   <name>4LoginInvalid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8aadea31-36ae-4ddd-b1a8-1f94b5955e1e</testCaseGuid>
+</TestCaseEntity>

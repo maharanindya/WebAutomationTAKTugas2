@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>VB001 - ViewBasketSuccess</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ebf28e6-2860-4699-ba7f-75826db0f567</testCaseGuid>
+</TestCaseEntity>

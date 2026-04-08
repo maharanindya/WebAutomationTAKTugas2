@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>berhasil melihat keranjang setelah menambahkan produk</description>
+   <name>11ViewBasketFailed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e8d94598-932b-4397-93f8-c575abd7537f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>berhasil checkout pesanan dalam keranjang</description>
+   <name>CO001 - CheckoutSuccess</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>92165763-eaef-4967-8f69-30862edb2004</testCaseGuid>
+</TestCaseEntity>

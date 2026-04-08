@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>VB001 - ViewBasketFailed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c89bdbf0-b451-4ce2-b544-863d07714bd9</testCaseGuid>
+</TestCaseEntity>

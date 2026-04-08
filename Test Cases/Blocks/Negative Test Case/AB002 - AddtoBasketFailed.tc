@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>gagal menambahkan produk ke keranjang karena quantity tidak masuk akal</description>
+   <name>AB002 - AddtoBasketFailed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>25e21e60-2679-4731-b5e6-f0e00ea20c40</testCaseGuid>
+</TestCaseEntity>

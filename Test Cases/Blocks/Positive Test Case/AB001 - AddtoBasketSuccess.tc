@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>berhasil menambahkan produk ke keranjang</description>
+   <name>AB001 - AddtoBasketSuccess</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8a8e1228-4805-458e-b624-ccb593c6b435</testCaseGuid>
+</TestCaseEntity>
