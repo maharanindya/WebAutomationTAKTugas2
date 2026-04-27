@@ -21,7 +21,7 @@ WebUI.openBrowser('')
 
 WebUI.maximizeWindow()
 
-WebUI.navigateToUrl('https://practice.automationtesting.in/')
+WebUI.navigateToUrl(GlobalVariable.baseUrl)
 
 WebUI.delay(5, FailureHandling.STOP_ON_FAILURE)
 

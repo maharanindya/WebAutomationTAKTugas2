@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>1RegisterValid</name>
+   <name>AddtoBasketSuccess</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>18caff4a-b9be-424f-8364-49195d403bd3</testCaseGuid>
+   <testCaseGuid>8587da09-ed01-41ff-83e9-e7113412705b</testCaseGuid>
 </TestCaseEntity>

@@ -6,4 +6,30 @@
    <comment></comment>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>9e5544c5-8605-4f8c-b060-8465e92bf074</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9cf8a432-2850-491c-9319-7320d80a7506</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9a7ff01a-4d7c-45aa-888c-354d5de96de3</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'indy@gmail.com'</defaultValue>
+      <description></description>
+      <id>9cf8a432-2850-491c-9319-7320d80a7506</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'SLqdfkX7+Zxc8uIEq4VBUA=='</defaultValue>
+      <description></description>
+      <id>9a7ff01a-4d7c-45aa-888c-354d5de96de3</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
 </TestCaseEntity>

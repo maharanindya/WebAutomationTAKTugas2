@@ -19,15 +19,18 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.callTestCase(findTestCase('Blocks/Reusable Test Case/TC001 - OpenBrowser'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.callTestCase(findTestCase('Blocks/Positive Test Case/Login/LG001 - Login_Success'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.callTestCase(findTestCase('Blocks/Positive Test Case/Login/LG001 - Login_Success'), [('username') : username, ('password') : password], 
+    FailureHandling.STOP_ON_FAILURE)
 
 WebUI.callTestCase(findTestCase('Blocks/Positive Test Case/VP001 - ViewProductSuccess'), [:], FailureHandling.STOP_ON_FAILURE)
 
 WebUI.callTestCase(findTestCase('Blocks/Positive Test Case/AB001 - AddtoBasketSuccess'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.callTestCase(findTestCase('Blocks/Positive Test Case/VB001 - ViewBasketSuccess'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.callTestCase(findTestCase('Blocks/Positive Test Case/VB001 - ViewBasketSuccess'), [('Quantity') : Quantity], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.callTestCase(findTestCase('Blocks/Positive Test Case/CO001 - CheckoutSuccess'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.callTestCase(findTestCase('Blocks/Positive Test Case/CO001 - CheckoutSuccess'), [('FirstName') : FirstName, ('LastName') : LastName
+        , ('CompanyName') : CompanyName, ('EmailAddress') : EmailAddress, ('Phone') : Phone, ('Country') : Country, ('Address') : Address
+        , ('TownCity') : TownCity, ('Province') : Province, ('Postcode') : Postcode, ('PayMethod') : PayMethod], FailureHandling.STOP_ON_FAILURE)
 
 WebUI.callTestCase(findTestCase('Blocks/Reusable Test Case/TC002 - CloseBrowser'), [:], FailureHandling.STOP_ON_FAILURE)
 

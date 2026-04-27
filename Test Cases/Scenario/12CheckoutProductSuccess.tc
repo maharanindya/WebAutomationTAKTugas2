@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>berhasil checkout produk yang ada di dalam keranjang</description>
-   <name>12CheckoutProductSuccess</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>197da1cb-b275-46bb-804e-d77f9a2bec87</testCaseGuid>
-</TestCaseEntity>

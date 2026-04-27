@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description>berhasil checkout produk yang ada di dalam keranjang</description>
-   <name>13CheckoutProductFailed</name>
+   <name>CheckoutProductFailed</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>8AddtoBasketFailedBug</name>
+   <name>AddtoBasketFailed</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>07999923-4f58-45ea-baba-aef91c27122f</testCaseGuid>
+   <testCaseGuid>c40c5630-342d-459e-8ea1-4db8e2446202</testCaseGuid>
 </TestCaseEntity>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description>Skenario register gagal karena email sudah terdaftar</description>
-   <name>2RegisterInvalid</name>
+   <name>RegisterInvalid</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>

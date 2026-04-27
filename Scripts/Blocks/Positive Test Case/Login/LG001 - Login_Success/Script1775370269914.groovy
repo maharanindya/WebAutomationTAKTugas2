@@ -19,9 +19,9 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.click(findTestObject('Main_Menu/btn_Menu_My Account'))
 
-WebUI.setText(findTestObject('Page_MyAccount/Login/textField_username'), 'indy@gmail.com')
+WebUI.setText(findTestObject('Page_MyAccount/Login/textField_username'), username)
 
-WebUI.setEncryptedText(findTestObject('Page_MyAccount/Login/textField_password'), 'SLqdfkX7+Zxc8uIEq4VBUA==')
+WebUI.setEncryptedText(findTestObject('Page_MyAccount/Login/textField_password'), password)
 
 WebUI.click(findTestObject('Page_MyAccount/Login/btn_login'))
 

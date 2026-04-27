@@ -6,4 +6,17 @@
    <comment></comment>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>4ebf28e6-2860-4699-ba7f-75826db0f567</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>669fd01d-e246-4a25-9708-6b1e35d2634c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'3'</defaultValue>
+      <description></description>
+      <id>669fd01d-e246-4a25-9708-6b1e35d2634c</id>
+      <masked>false</masked>
+      <name>Quantity</name>
+   </variable>
 </TestCaseEntity>

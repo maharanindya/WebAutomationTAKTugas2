@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Scenario berhasil login</description>
-   <name>3LoginValid</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>d8513af0-f816-44ea-8aab-96aa2a1c9c89</testCaseGuid>
-</TestCaseEntity>
